@@ -1,0 +1,56 @@
+<Project Sdk="Microsoft.NET.Sdk.Web">
+
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <GenerateTargetFrameworkAttribute>false</GenerateTargetFrameworkAttribute>
+    <GenerateAssemblyInfo>false</GenerateAssemblyInfo>
+    <RootNamespace>Backend_Intern_Assigment</RootNamespace>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <Compile Remove="Domain\**" />
+    <Compile Remove="Presentation\**" />
+    <Compile Remove="Presistance\**" />
+    <Compile Remove="Services.Abstractions\**" />
+    <Compile Remove="Services\**" />
+    <Compile Remove="Shared\**" />
+    <Content Remove="Domain\**" />
+    <Content Remove="Presentation\**" />
+    <Content Remove="Presistance\**" />
+    <Content Remove="Services.Abstractions\**" />
+    <Content Remove="Services\**" />
+    <Content Remove="Shared\**" />
+    <EmbeddedResource Remove="Domain\**" />
+    <EmbeddedResource Remove="Presentation\**" />
+    <EmbeddedResource Remove="Presistance\**" />
+    <EmbeddedResource Remove="Services.Abstractions\**" />
+    <EmbeddedResource Remove="Services\**" />
+    <EmbeddedResource Remove="Shared\**" />
+    <None Remove="Domain\**" />
+    <None Remove="Presentation\**" />
+    <None Remove="Presistance\**" />
+    <None Remove="Services.Abstractions\**" />
+    <None Remove="Services\**" />
+    <None Remove="Shared\**" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Microsoft.EntityFrameworkCore.Design" Version="8.0.20">
+      <PrivateAssets>all</PrivateAssets>
+      <IncludeAssets>runtime; build; native; contentfiles; analyzers; buildtransitive</IncludeAssets>
+    </PackageReference>
+    <PackageReference Include="Swashbuckle.AspNetCore" Version="6.6.2" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="Presentation\Presentation.csproj" />
+    <ProjectReference Include="Presistance\Presistance.csproj" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Folder Include="wwwroot\images\" />
+  </ItemGroup>
+
+</Project>
